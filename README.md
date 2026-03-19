@@ -233,3 +233,10 @@ The most impactful areas right now:
 ## License
 
 [MIT](./LICENSE) — Use it, fork it, build on it.
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-19
